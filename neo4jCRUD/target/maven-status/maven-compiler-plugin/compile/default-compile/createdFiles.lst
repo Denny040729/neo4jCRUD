@@ -1,0 +1,14 @@
+com\mycompany\neo4jcrud\controlador\RecetasController.class
+com\mycompany\neo4jcrud\modelo\Receta.class
+com\mycompany\neo4jcrud\modelo\Persona.class
+com\mycompany\neo4jcrud\modelo\RecetaRequest.class
+com\mycompany\neo4jcrud\JakartaRestConfiguration.class
+com\mycompany\neo4jcrud\modelo\RelacionRequest.class
+com\mycompany\neo4jcrud\controlador\PersonasController.class
+com\mycompany\neo4jcrud\modelo\Ingrediente.class
+com\mycompany\neo4jcrud\modelo\PersonaRequest.class
+com\mycompany\neo4jcrud\persistencia\RecetaDB.class
+com\mycompany\neo4jcrud\bean\neo4jBean.class
+com\mycompany\neo4jcrud\controlador\RelacionesController.class
+com\mycompany\neo4jcrud\persistencia\PersonaDB.class
+com\mycompany\neo4jcrud\resources\JakartaEE11Resource.class

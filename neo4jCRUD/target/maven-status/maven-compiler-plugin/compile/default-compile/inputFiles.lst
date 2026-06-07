@@ -1,0 +1,16 @@
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\bean\neo4jBean.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\controlador\PersonasController.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\controlador\RecetasController.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\controlador\RelacionesController.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\JakartaRestConfiguration.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\Ingrediente.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\Persona.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\PersonaRequest.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\Receta.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\RecetaRequest.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\modelo\RelacionRequest.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\persistencia\PersonaDB.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\persistencia\RecetaDB.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\resources\JakartaEE11Resource.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\utiles\ConexionNeo4j.java
+C:\Users\denym\OneDrive\Documentos\NetBeansProjects\neo4jcrud\staging\neo4jCRUD\src\main\java\com\mycompany\neo4jcrud\utiles\ConfigFile.java
